@@ -1,0 +1,15 @@
+# Core engine (src/sherlock_id) has ZERO external dependencies on purpose --
+# it runs with just the Python standard library so the identification logic
+# itself is trivially portable/embeddable.
+
+# Only needed for the optional real-time demo server:
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+
+# Only needed if you enable the optional LLM-backed transcript classifier
+# (src/sherlock_id/llm_classifier.py):
+anthropic>=0.34
+
+# Testing
+pytest>=8.0
